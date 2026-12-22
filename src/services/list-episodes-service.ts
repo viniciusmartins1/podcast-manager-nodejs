@@ -1,18 +1,7 @@
+import { repositoryPodcast } from "../repositories/podcasts-repository";
+
 export const serviceListEpisodes = async () => {
-  const data = [
-    {
-      podcastName: "flow",
-      episode: "CBUM - Flow #139",
-      videoId: "",
-      category: ["saúde", "bodybuilder"],
-    },
-    {
-      podcastName: "flow",
-      episode: "CBUM - Flow #139",
-      videoId: "",
-      category: ["saúde", "bodybuilder"],
-    },
-  ];
+  const data = await repositoryPodcast();
 
   return data;
 };
