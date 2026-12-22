@@ -22,25 +22,27 @@ Listar os episódios podcasts em sessões de categorias
 
 ### Como vou implementar
 
-Vou retornar em um api rest (json) o nome do podcast, nome do episódio, imagem de capa, link, category
+GET: retorna lista de episódios
+
+response:
 
 ```js
 [
   {
-    podcastName: "flow"
-    episode: "CBUM - Flow #139"
-    videoId: ""
-    cover: ""
-    link: ""
-    category: ["saúde", "bodybuilder"]
+    podcastName: "flow",
+    episode: "CBUM - Flow #139",
+    videoId: "",
+    cover: "",
+    link: "",
+    category: ["saúde", "bodybuilder"],
   },
   {
-    podcastName: "flow"
-    episode: "CBUM - Flow #139"
-    videoId: ""
-    cover: ""
-    link: ""
-    category: ["saúde", "bodybuilder"]
+    podcastName: "flow",
+    episode: "CBUM - Flow #139",
+    videoId: "",
+    cover: "",
+    link: "",
+    category: ["saúde", "bodybuilder"],
   },
-]
+];
 ```
