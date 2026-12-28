@@ -8,7 +8,7 @@ export const serviceFilterEpisodes = async (
 ): Promise<FilterPodCastModel> => {
   let responseFormat: FilterPodCastModel;
 
-  const queryString = podcastName?.split("?p=")[1] || "";
+  const queryString = podcastName?.split("?podcastName=")[1] || "";
 
   const data = await repositoryPodcast(queryString);
 
